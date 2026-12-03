@@ -87,7 +87,11 @@ def fetch_latest():
 
 def latest_row():
     cache = ROOT / "assets" / "latest.json"
-    latest = fetch_latest()
+    try:
+        latest = fetch_latest()
+    except Exception as e:  # API hiccup at night: keep yesterday's line instead of failing the action
+        print(f"latest commit not fetched ({e}), using {cache.name}")
+        latest = None
     if latest:
         cache.write_text(json.dumps(latest, indent=2) + "\n", encoding="utf-8")
     elif cache.exists():
