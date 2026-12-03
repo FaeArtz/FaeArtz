@@ -15,17 +15,17 @@
 <text x="40" y="152" fill="#4a3c78" font-size="16">forks</text>
 <text x="130" y="152" font-size="16"><tspan fill="#f472b6" font-weight="700">3</tspan><tspan dx="10" fill="#a78bfa">people built on my stuff</tspan></text>
 <text x="40" y="180" fill="#4a3c78" font-size="16">repos</text>
-<text x="130" y="180" font-size="16"><tspan fill="#f472b6" font-weight="700">2</tspan><tspan dx="10" fill="#a78bfa">public, not counting forks</tspan></text>
+<text x="130" y="180" font-size="16"><tspan fill="#f472b6" font-weight="700">3</tspan><tspan dx="10" fill="#a78bfa">public, not counting forks</tspan></text>
 <text x="40" y="218" fill="#4a3c78" font-size="16">langs</text>
 <rect x="130" y="208" width="9" height="9" rx="2" fill="#f472b6"/>
-<text x="144" y="217" fill="#a78bfa" font-size="13">Python 88%</text>
+<text x="144" y="217" fill="#a78bfa" font-size="13">Python 91%</text>
 <rect x="246" y="208" width="9" height="9" rx="2" fill="#a78bfa"/>
-<text x="260" y="217" fill="#a78bfa" font-size="13">Shell 10%</text>
-<rect x="354" y="208" width="9" height="9" rx="2" fill="#ff9ed2"/>
-<text x="368" y="217" fill="#a78bfa" font-size="13">Makefile 2%</text>
-<rect x="40.0" y="228" width="706.2" height="8" fill="#f472b6"/>
-<rect x="746.2" y="228" width="78.3" height="8" fill="#a78bfa"/>
-<rect x="824.6" y="228" width="15.4" height="8" fill="#ff9ed2"/>
+<text x="260" y="217" fill="#a78bfa" font-size="13">Shell 8%</text>
+<rect x="346" y="208" width="9" height="9" rx="2" fill="#ff9ed2"/>
+<text x="360" y="217" fill="#a78bfa" font-size="13">Makefile 2%</text>
+<rect x="40.0" y="228" width="726.1" height="8" fill="#f472b6"/>
+<rect x="766.1" y="228" width="61.7" height="8" fill="#a78bfa"/>
+<rect x="827.8" y="228" width="12.2" height="8" fill="#ff9ed2"/>
 <text text-anchor="end" x="840" y="258" fill="#4a3c78" font-size="12">updated 2026-12-03</text>
 <rect width="880" height="270" rx="14" fill="url(#scan)"/>
 </svg>
