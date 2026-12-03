@@ -63,7 +63,8 @@ def fetch():
 
 def build(user, th):
     BG, PURPLE, DIM, PINK, LANG_COLORS = th["bg"], th["text"], th["dim"], th["accent"], th["langs"]
-    repos = user["repositories"]["nodes"]
+    # the profile repo itself (README + these scripts) is not a project, leave it out
+    repos = [r for r in user["repositories"]["nodes"] if r["name"].lower() != LOGIN.lower()]
     stars = sum(r["stargazerCount"] for r in repos)
     forks = sum(r["forkCount"] for r in repos)
     top = max(repos, key=lambda r: r["stargazerCount"])
