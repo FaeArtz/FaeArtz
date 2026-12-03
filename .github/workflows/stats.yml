@@ -1,0 +1,30 @@
+# Redraws the stats and the boot log ("latest" line) once a day, commits when something changed.
+name: stats
+
+on:
+  schedule:
+    - cron: "17 4 * * *"   # daily 04:17 UTC
+  workflow_dispatch:       # "Run workflow" button in the Actions tab
+
+permissions:
+  contents: write
+
+jobs:
+  draw:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: draw stats + boot log
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python3 scripts/stats_svg.py
+          python3 scripts/boot_svg.py
+      - name: commit if changed
+        run: |
+          git diff --quiet -- assets/ && { echo "no change"; exit 0; }
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/
+          git commit -m "stats: nightly update"
+          git push
