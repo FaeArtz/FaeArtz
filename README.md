@@ -15,10 +15,9 @@
   </a>
 </p>
 
-hi, i'm finn :3 i draw characters, roll dice at pen&paper night and spend way too much time making my arch setup pretty.
-most of what ends up here are boot themes in black, purple and pink.
+hi :3 most of what ends up here are boot themes in black, purple and pink, because making my setup pretty is way too much fun.
 
-my art lives on **[faeartz.art](https://faeartz.art/)**, commissions are open: **[faeartz.art/commissions](https://faeartz.art/commissions)**
+my art lives on **[faeartz.art](https://faeartz.art/)**, commission requests and the current queue are at **[faeartz.art/commissions](https://faeartz.art/commissions)**
 
 purrr-boot is named after [purrr](https://purrr.chat/i/community?from=github-profile), ashley's cozy home for communities (no ads, no tracking). come say hi in the community den
 
