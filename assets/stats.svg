@@ -18,20 +18,20 @@
 <text x="130" y="180" font-size="16"><tspan fill="#f472b6" font-weight="700">5</tspan><tspan dx="10" fill="#a78bfa">public, not counting forks</tspan></text>
 <text x="40" y="218" fill="#4a3c78" font-size="16">langs</text>
 <rect x="130" y="208" width="9" height="9" rx="2" fill="#f472b6"/>
-<text x="144" y="217" fill="#a78bfa" font-size="13">Kotlin 57%</text>
+<text x="144" y="217" fill="#a78bfa" font-size="13">Kotlin 60%</text>
 <rect x="246" y="208" width="9" height="9" rx="2" fill="#a78bfa"/>
-<text x="260" y="217" fill="#a78bfa" font-size="13">Rust 34%</text>
+<text x="260" y="217" fill="#a78bfa" font-size="13">Rust 31%</text>
 <rect x="346" y="208" width="9" height="9" rx="2" fill="#ff9ed2"/>
 <text x="360" y="217" fill="#a78bfa" font-size="13">Python 5%</text>
 <rect x="454" y="208" width="9" height="9" rx="2" fill="#6d52be"/>
 <text x="468" y="217" fill="#a78bfa" font-size="13">Shell 3%</text>
 <rect x="554" y="208" width="9" height="9" rx="2" fill="#4a3c78"/>
 <text x="568" y="217" fill="#a78bfa" font-size="13">C++ 0%</text>
-<rect x="40.0" y="228" width="457.6" height="8" fill="#f472b6"/>
-<rect x="497.6" y="228" width="272.2" height="8" fill="#a78bfa"/>
-<rect x="769.8" y="228" width="43.1" height="8" fill="#ff9ed2"/>
-<rect x="812.9" y="228" width="23.7" height="8" fill="#6d52be"/>
-<rect x="836.5" y="228" width="2.0" height="8" fill="#4a3c78"/>
-<text text-anchor="end" x="840" y="258" fill="#4a3c78" font-size="12">updated 2026-12-28</text>
+<rect x="40.0" y="228" width="480.0" height="8" fill="#f472b6"/>
+<rect x="520.0" y="228" width="251.2" height="8" fill="#a78bfa"/>
+<rect x="771.2" y="228" width="41.2" height="8" fill="#ff9ed2"/>
+<rect x="812.4" y="228" width="24.4" height="8" fill="#6d52be"/>
+<rect x="836.9" y="228" width="2.0" height="8" fill="#4a3c78"/>
+<text text-anchor="end" x="840" y="258" fill="#4a3c78" font-size="12">updated 2026-12-29</text>
 <rect width="880" height="270" rx="14" fill="url(#scan)"/>
 </svg>
